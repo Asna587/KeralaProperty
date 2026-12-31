@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-23T10:56:02 IST" name="Suite" finished-at="2026-12-23T10:56:29 IST" duration-ms="26917">
+    <groups>
+    </groups>
+    <test started-at="2026-12-23T10:56:02 IST" name="Test" finished-at="2026-12-23T10:56:29 IST" duration-ms="26917">
+      <class name="com.keralaproperty.test.AddPropertytest">
+        <test-method is-config="true" signature="beforemthd(java.lang.reflect.Method)[pri:0, instance:com.keralaproperty.test.AddPropertytest@359f7cdf]" started-at="2026-12-23T10:56:25 IST" name="beforemthd" finished-at="2026-12-23T10:56:25 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.keralaproperty.test.AddPropertytest.propertytest() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemthd -->
+        <test-method signature="propertytest()[pri:0, instance:com.keralaproperty.test.AddPropertytest@359f7cdf]" started-at="2026-12-23T10:56:25 IST" name="propertytest" finished-at="2026-12-23T10:56:28 IST" duration-ms="3713" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- propertytest -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:com.keralaproperty.test.AddPropertytest@359f7cdf]" started-at="2026-12-23T10:56:28 IST" name="browserclose" finished-at="2026-12-23T10:56:28 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=propertytest status=SUCCESS method=AddPropertytest.propertytest()[pri:0, instance:com.keralaproperty.test.AddPropertytest@359f7cdf] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+      </class> <!-- com.keralaproperty.test.AddPropertytest -->
+      <class name="com.keralaproperty.test.KPLogintest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.keralaproperty.test.KPLogintest@694abbdc]" started-at="2026-12-23T10:56:02 IST" name="setup" finished-at="2026-12-23T10:56:22 IST" duration-ms="19907" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="beforemthd(java.lang.reflect.Method)[pri:0, instance:com.keralaproperty.test.KPLogintest@694abbdc]" started-at="2026-12-23T10:56:22 IST" name="beforemthd" finished-at="2026-12-23T10:56:22 IST" duration-ms="34" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.keralaproperty.test.KPLogintest.logintest() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemthd -->
+        <test-method signature="logintest()[pri:0, instance:com.keralaproperty.test.KPLogintest@694abbdc]" started-at="2026-12-23T10:56:22 IST" name="logintest" finished-at="2026-12-23T10:56:24 IST" duration-ms="2078" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logintest -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:com.keralaproperty.test.KPLogintest@694abbdc]" started-at="2026-12-23T10:56:24 IST" name="browserclose" finished-at="2026-12-23T10:56:24 IST" duration-ms="9" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=logintest status=SUCCESS method=KPLogintest.logintest()[pri:0, instance:com.keralaproperty.test.KPLogintest@694abbdc] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="beforemthd(java.lang.reflect.Method)[pri:0, instance:com.keralaproperty.test.KPLogintest@694abbdc]" started-at="2026-12-23T10:56:24 IST" name="beforemthd" finished-at="2026-12-23T10:56:24 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.keralaproperty.test.KPLogintest.titleVerification()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemthd -->
+        <test-method signature="titleVerification()[pri:0, instance:com.keralaproperty.test.KPLogintest@694abbdc]" started-at="2026-12-23T10:56:24 IST" name="titleVerification" finished-at="2026-12-23T10:56:24 IST" duration-ms="30" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- titleVerification -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:com.keralaproperty.test.KPLogintest@694abbdc]" started-at="2026-12-23T10:56:24 IST" name="browserclose" finished-at="2026-12-23T10:56:24 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=titleVerification status=SUCCESS method=KPLogintest.titleVerification()[pri:0, instance:com.keralaproperty.test.KPLogintest@694abbdc] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.keralaproperty.test.KPLogintest@694abbdc]" started-at="2026-12-23T10:56:28 IST" name="teardown" finished-at="2026-12-23T10:56:29 IST" duration-ms="918" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- com.keralaproperty.test.KPLogintest -->
+      <class name="com.keralaproperty.test.KPHometest">
+        <test-method is-config="true" signature="beforemthd(java.lang.reflect.Method)[pri:0, instance:com.keralaproperty.test.KPHometest@4f18837a]" started-at="2026-12-23T10:56:24 IST" name="beforemthd" finished-at="2026-12-23T10:56:24 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.keralaproperty.test.KPHometest.textValidation()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemthd -->
+        <test-method signature="textValidation()[pri:0, instance:com.keralaproperty.test.KPHometest@4f18837a]" started-at="2026-12-23T10:56:24 IST" name="textValidation" finished-at="2026-12-23T10:56:25 IST" duration-ms="74" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- textValidation -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:com.keralaproperty.test.KPHometest@4f18837a]" started-at="2026-12-23T10:56:25 IST" name="browserclose" finished-at="2026-12-23T10:56:25 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=textValidation status=SUCCESS method=KPHometest.textValidation()[pri:0, instance:com.keralaproperty.test.KPHometest@4f18837a] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="beforemthd(java.lang.reflect.Method)[pri:0, instance:com.keralaproperty.test.KPHometest@4f18837a]" started-at="2026-12-23T10:56:25 IST" name="beforemthd" finished-at="2026-12-23T10:56:25 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void com.keralaproperty.test.KPHometest.titleVerification()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforemthd -->
+        <test-method signature="titleVerification()[pri:0, instance:com.keralaproperty.test.KPHometest@4f18837a]" started-at="2026-12-23T10:56:25 IST" name="titleVerification" finished-at="2026-12-23T10:56:25 IST" duration-ms="23" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- titleVerification -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:com.keralaproperty.test.KPHometest@4f18837a]" started-at="2026-12-23T10:56:25 IST" name="browserclose" finished-at="2026-12-23T10:56:25 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=titleVerification status=SUCCESS method=KPHometest.titleVerification()[pri:0, instance:com.keralaproperty.test.KPHometest@4f18837a] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+      </class> <!-- com.keralaproperty.test.KPHometest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
